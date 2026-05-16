@@ -1,0 +1,370 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #000000;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 25% 25% 20% 29%;
+    grid-template-rows: 12% 20% 30% 16.5% 18.5%;
+
+    grid-template-areas: 
+    "TL TL TC TR"
+    "TL TL TC CR"
+    "BL CL1 TC CR"
+    "BL CL2 BR BR"
+    "BL CB BR BR";
+    gap: 5px;
+}
+
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.TopLeft{
+    background-color: #111111;
+    grid-area: TL;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+}
+
+.HoadMan{
+    height: 90%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    margin: 5px;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.HoadManimg{
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.MoreCases{
+    height: 100%;
+    width: 50%;
+    background-color: #161618;
+    display: flex;
+    justify-content: center;
+    border-radius: 25px;
+
+}
+
+.TopCenter{
+    grid-area: TC;
+    background-color: #161618;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 20px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: #FFFFFF;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+.item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.item.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    position: relative;
+}
+
+.label {
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    margin-left: 15px;
+}
+
+.icon {
+    font-size: 18px;
+    width: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    background-color: #9D5BFF;
+    border-radius: 50%;
+    margin-left: auto; 
+}
+
+.separator {
+    border: none;
+    border-top: 1px solid #222;
+    margin: 10px 0;
+}
+
+.TopRight {
+    grid-area: TR;
+    background-color: #8225d3;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    overflow: hidden;
+}
+
+.BannerContent {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-around;
+}
+
+.BannerSide {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.BoxIcon {
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.BannerText {
+    color: white;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.BannerDivider {
+    width: 1px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.3);
+    margin: 0 10px;
+}
+
+.CenterRight{
+    grid-area: CR;
+    padding: 10px;
+    background-color: #161618;
+    overflow: hidden;
+    border-radius: 25px;
+}
+
+
+.BottomLeft{
+    grid-area: BL;
+    background-color: rgb(7, 7, 7);
+    border: 2px solid yellow;
+    border-radius: 25px;
+    border-radius: 25px;
+}
+
+.BUTUSIC{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 112px;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+}
+
+.illustrations{
+    padding-left: 30px;
+    color: rgb(220, 14, 220);
+    font-size: 20px;
+}
+
+.linesection{
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+}
+
+.line {
+    display: inline-block;
+    width: calc(100% - 20px);
+    border-top: 2px solid rgb(248, 223, 66);
+    vertical-align: middle;
+}
+
+.Bit{
+    overflow: hidden;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+
+.BitCoin{
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.bottomPart{
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.BarCode{
+    height: 30%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+.CenterLeft1{
+    display: grid;
+    padding: 15px;
+    grid-area: CL1;
+    background-color: #161618;
+    border-radius: 25px;
+    grid-template-rows: 50% 20% 10%;
+    grid-template-areas: 
+    "CL1T"
+    "CL1M"
+    "CL1B";
+}
+
+.CL1Top{
+    display: flex;
+    grid-area: CL1T;
+    gap: 10px;
+    font-size: 15px;
+    color: #aba7a7;
+    padding-top: 2%;
+}
+
+.CL1Mid{
+    grid-area: CL1M;
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    padding: 2px;
+}
+
+.CL1Bottom{
+    grid-area: CL1B;
+    color: #aba7a7;
+    font-size: 0.8rem;
+    padding-top: 8%;
+}
+
+.MapIcon{
+    padding: 2px;
+    background-color: #f4d24b;
+    border-radius: 50%;
+}
+
+.CenterLeft2{
+    grid-area: CL2;
+    background-color: #161618;
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-evenly;
+    overflow: hidden;
+}
+
+.BottomRight{
+    grid-area: BR;
+    border-radius: 25px;
+    background-color: azure;
+    padding: 1.5rem;
+}
+
+.star-rating {
+    display: flex;
+    justify-content: end;
+    font-size: 2rem;
+}
+
+.star {
+    color: #f4d24b;
+}
+
+.BRTop{
+    display: flex;
+    justify-content: space-between;
+}
+
+.BrTopText{
+    font-size: 2.5rem;
+}
+
+.Rating{
+    font-size: 5rem;
+}
+
+.BrBottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+}
+
+.BrBText{
+    color: #222;
+}
+
+button{
+    width: 25%;
+    font-size: 1.1rem;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #9D5BFF;
+    color: aliceblue;
+    border: 0px;
+}
+
+button:hover{
+    background-color: #8225d3;
+}
+
+.CenterBottom{
+    grid-area: CB;
+    border-radius: 25px;
+    background-color: #f4d24b;
+    padding: 5%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.CBText{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+aside{
+    background-color: crimson;
+}
+
+section{
+    background-color: aqua;
+}
